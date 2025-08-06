@@ -1,7 +1,7 @@
 /* Test code for LaskaKit microESP-MOSFET_Shield
  * 
- * Board:   LaskaKit microESP                https://www.laskakit.cz/laskakit-esp32-devkit/
- * Shield:  LaskaKit microESP-MOSFET_Shield  
+ * Board:   LaskaKit microESP                https://www.laskakit.cz/laskakit-microesp/
+ * Shield:  LaskaKit microESP-MOSFET_Shield  https://www.laskakit.cz/laskakit-microesp-mosfet-shield/
  *
  * Email:podpora@laskakit.cz
  * Web:laskakit.cz
